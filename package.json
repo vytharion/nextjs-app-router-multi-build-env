@@ -5,6 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:all": "bun run scripts/build-site.mjs alpha && bun run scripts/build-site.mjs beta && bun run scripts/build-site.mjs gamma",
+    "build:alpha": "bun run scripts/build-site.mjs alpha",
+    "build:beta": "bun run scripts/build-site.mjs beta",
+    "build:gamma": "bun run scripts/build-site.mjs gamma",
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },

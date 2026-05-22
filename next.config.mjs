@@ -8,6 +8,8 @@ if (!seoSite) {
 
 const config = {
   reactStrictMode: true,
+  output: "export",
+  trailingSlash: true,
   env: {
     SEO_SITE: seoSite,
   },
